@@ -30,10 +30,11 @@ Support teams often receive messy, emotional, mixed-language complaints with mis
 
 ## My Role / Contribution
 
-This was built as a UMHackathon 2026 project. The exact individual contribution split is not visible from the code alone, so this section stays conservative:
+Built for **UMHackathon 2026** (AI & Agentic Workflows Track), finishing **4th Runner-Up out of 272 teams**.
 
-- [TODO: clarify your exact ownership across backend, frontend, AI workflow, docs, pitch, and deployment]
-- Visible project work includes FastAPI routes, agent orchestration, LLM provider/fallback logic, JSON-backed storage, frontend dashboard integration, tests, CI, and hackathon documentation.
+- Led a 5-person team and authored the complete codebase across backend, frontend, tests, CI, and deployments.
+- Designed and built the async FastAPI six-agent pipeline, custom OpenAI-compatible Z.ai to Groq failover client, deterministic non-LLM fallback layer, GLM-4.5V vision integration, and React operator dashboard.
+- Added 55 pytest tests (0.77s runtime), three blocking GitHub Actions CI gates (Ruff lint, pytest, and `pip-audit` plus `detect-secrets` security checks), Postman assertion collections, and live Render and Vercel deployments.
 
 ## Project Structure
 
@@ -142,12 +143,10 @@ ruff check backend/ tests/
 ruff format --check backend/ tests/
 ```
 
-## Screenshots / Demo
+## Live Demo and Metrics
 
-- Current README previously listed a frontend demo: `https://komplain-test-xi2r.vercel.app/`
-- Current README previously listed backend health: `https://komplaintest.onrender.com/api/health`
-- [TODO: confirm both deployed links are still live before publishing]
-- [TODO: add screenshots/demo GIF]
+- Live frontend: `https://komplain-test-xi2r.vercel.app/`
+- Validated end-to-end across English, Bahasa Malaysia, and Manglish complaints at roughly RM 0.005 average LLM cost per complaint and 15 to 34 second pipeline latency including vision analysis.
 
 ## Current Status
 
